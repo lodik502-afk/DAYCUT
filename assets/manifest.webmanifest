@@ -1,0 +1,24 @@
+{
+  "name": "DAYCUT",
+  "short_name": "DAYCUT",
+  "lang": "ru",
+  "id": "./",
+  "start_url": "./app.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#07090D",
+  "background_color": "#07090D",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
